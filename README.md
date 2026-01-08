@@ -1,3 +1,11 @@
+This code accompanies the following paper:
+
+**Delos Reyes, R., Capurro, D., & Geard, N. (2026). _Data assimilation in emergency department simulations for real-time disaster response_. International Journal of Disaster Risk Reduction. [https://doi.org/10.1016/j.ijdrr.2026.105995](https://doi.org/10.1016/j.ijdrr.2026.105995)**
+
+<img width="12500" height="5000" alt="IJDRR-D-25-03636_graphical_abstract" src="https://github.com/user-attachments/assets/18aa3c4a-91e1-475f-a948-c4e925d91f37" />
+
+---
+
 **Setting up the environment**
 1. Download [anaconda](https://docs.anaconda.com/)
 2. Run
